@@ -1,2 +1,3 @@
-/yt/main https://youtube.com/@Flower_r4sr0 302
-/yt/abc https://youtube.com/@abc_r4sr0 302
+/p/yt?h=* https://youtube.com/@:splat 302
+/p/ytm?h=* https://music.youtube.com/@:splat 302
+/p/gh?s=* https://github.com/:splat
